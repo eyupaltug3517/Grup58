@@ -5,7 +5,7 @@ Sakarya Üniversitesi Bilgisayar Mühendisliği, 2026-2027 Güz İşletim Sistem
 Grup 58 üyeleri:
 
 - Eyüp Altuğ Tunç - Y265012027
-- (Ad Soyad - Numara)
+- Muhammed Emin Onay - Y265012026
 
 ## Derleme ve çalıştırma
 

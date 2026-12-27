@@ -1,0 +1,400 @@
+[     0.016 ms] Yapılandırma : config/deney3.conf
+[     0.028 ms] Süre         : 60 sn, 4 üretici, 5 tüketici, kurtarma açık
+[     0.029 ms] Tampon       : A[5]
+[     0.030 ms] Tampon       : B[5]
+[     0.031 ms] Üretici      : P1   - -> A+B (10 ms)
+[     0.032 ms] Üretici      : P2   - -> B+A (10 ms)
+[     0.033 ms] Üretici      : P3   - -> A+B (10 ms)
+[     0.034 ms] Üretici      : P4   - -> B+A (10 ms)
+[     0.034 ms] Tüketici     : C1   A+B -> - (10 ms)
+[     0.035 ms] Tüketici     : C2   B+A -> - (10 ms)
+[     0.036 ms] Tüketici     : C3   A+B -> - (10 ms)
+[     0.036 ms] Tüketici     : C4   B+A -> - (10 ms)
+[     0.037 ms] Tüketici     : C5   A+B -> - (10 ms)
+[     0.038 ms] 
+[     0.303 ms] Üretici P1 başladı (her 10 ms'de bir)
+[     0.353 ms] Üretici P3 başladı (her 10 ms'de bir)
+[     0.366 ms] Üretici P2 başladı (her 10 ms'de bir)
+[     0.385 ms] Üretici P4 başladı (her 10 ms'de bir)
+[     0.721 ms] Tüketici C1 başladı (her öğe 10 ms)
+[     0.724 ms] C1, A tamponu boş olduğu için bekliyor
+[     0.759 ms] Tüketici C2 başladı (her öğe 10 ms)
+[     0.761 ms] C2, A tamponu boş olduğu için bekliyor
+[     0.789 ms] Tüketici C3 başladı (her öğe 10 ms)
+[     0.790 ms] C3, A tamponu boş olduğu için bekliyor
+[     0.868 ms] Tüketici C4 başladı (her öğe 10 ms)
+[     0.870 ms] C4, A tamponu boş olduğu için bekliyor
+[     0.909 ms] Tüketici C5 başladı (her öğe 10 ms)
+[     0.910 ms] C5, A tamponu boş olduğu için bekliyor
+[    10.491 ms] P1 713 üretti
+[    10.538 ms] P1, A kilidini aldı
+[    10.547 ms] P3 325 üretti
+[    10.554 ms] P3, A kilidini bekliyor
+[    10.588 ms] P4 579 üretti
+[    10.590 ms] P4, B kilidini aldı
+[    10.619 ms] P2 967 üretti
+[    10.622 ms] P2, B kilidini bekliyor
+[    11.829 ms] P4, A kilidini bekliyor
+[    11.836 ms] P1, B kilidini bekliyor
+[   201.353 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P1)
+[   201.378 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi P4)
+[   401.733 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P1)
+[   401.748 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi P4)
+[   401.849 ms] *** KİLİTLENME #1 (mutex kaynaklı, 12. ms'de oluştu) ***
+[   401.850 ms]     Dairesel bekleme: P1 -> P4 -> P1
+[   401.852 ms]     P1, A kilidini tutuyor
+[   401.854 ms]     P1, B kilidini bekliyor
+[   401.855 ms]     P4, B kilidini tutuyor
+[   401.856 ms]     P4, A kilidini bekliyor
+[   401.857 ms]     Bloke olan toplam iş parçacığı: 9 / 9
+[   401.859 ms]     Kurban: P1 (beklemekten vazgeçecek)
+[   413.314 ms] P1, A kilidini bıraktı
+[   413.344 ms] P1 geri çekildi, tekrar deneyecek
+[   413.369 ms] P4, A kilidini aldı
+[   413.374 ms] P4, B tamponuna 579 ekledi (1/5)
+[   413.375 ms] P4, A tamponuna 579 ekledi (1/5)
+[   413.375 ms] P4, A kilidini bıraktı
+[   413.400 ms] P4, B kilidini bıraktı
+[   413.421 ms] P3, A kilidini aldı
+[   413.459 ms] P2, B kilidini aldı
+[   413.541 ms] C4, B kilidini bekliyor
+[   414.521 ms] P1, A kilidini bekliyor
+[   414.593 ms] P3, B kilidini bekliyor
+[   414.637 ms] P2, A kilidini bekliyor
+[   423.783 ms] P4 416 üretti
+[   423.811 ms] P4, B kilidini bekliyor
+[   602.201 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P3)
+[   602.217 ms] KAYNAK ÇEKİŞMESİ: B kilidini 3 iş parçacığı bekliyor (sahibi P2)
+[   802.460 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P3)
+[   802.469 ms] KAYNAK ÇEKİŞMESİ: B kilidini 3 iş parçacığı bekliyor (sahibi P2)
+[   802.514 ms] *** KİLİTLENME #2 (mutex kaynaklı, 415. ms'de oluştu) ***
+[   802.516 ms]     Dairesel bekleme: P3 -> P2 -> P3
+[   802.517 ms]     P3, A kilidini tutuyor
+[   802.518 ms]     P3, B kilidini bekliyor
+[   802.519 ms]     P2, B kilidini tutuyor
+[   802.520 ms]     P2, A kilidini bekliyor
+[   802.521 ms]     Bloke olan toplam iş parçacığı: 9 / 9
+[   802.522 ms]     Kurban: P2 (beklemekten vazgeçecek)
+[   816.386 ms] P2, B kilidini bıraktı
+[   816.402 ms] P2 geri çekildi, tekrar deneyecek
+[   816.415 ms] P3, B kilidini aldı
+[   816.489 ms] P3, A tamponuna 325 ekledi (2/5)
+[   816.490 ms] P3, B tamponuna 325 ekledi (2/5)
+[   816.491 ms] P3, B kilidini bıraktı
+[   816.512 ms] P3, A kilidini bıraktı
+[   816.533 ms] P4, B kilidini aldı
+[   816.557 ms] C1, A kilidini bekliyor
+[   816.534 ms] P1, A kilidini aldı
+[   817.679 ms] P4, A kilidini bekliyor
+[   817.699 ms] P1, B kilidini bekliyor
+[   818.567 ms] P2, B kilidini bekliyor
+[   826.666 ms] P3 964 üretti
+[   826.673 ms] P3, A tamponu dolu olduğu için bekliyor
+[  1002.784 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P1)
+[  1002.805 ms] KAYNAK ÇEKİŞMESİ: B kilidini 3 iş parçacığı bekliyor (sahibi P4)
+[  1002.807 ms] UZUN BEKLEME: C2 1000 ms'den uzun süredir A tamponundan veri bekliyor
+[  1002.807 ms] UZUN BEKLEME: C3 1000 ms'den uzun süredir A tamponundan veri bekliyor
+[  1002.808 ms] UZUN BEKLEME: C5 1000 ms'den uzun süredir A tamponundan veri bekliyor
+[  1203.307 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P1)
+[  1203.341 ms] KAYNAK ÇEKİŞMESİ: B kilidini 3 iş parçacığı bekliyor (sahibi P4)
+[  1203.488 ms] *** KİLİTLENME #3 (mutex kaynaklı, 818. ms'de oluştu) ***
+[  1203.490 ms]     Dairesel bekleme: P1 -> P4 -> P1
+[  1203.492 ms]     P1, A kilidini tutuyor
+[  1203.493 ms]     P1, B kilidini bekliyor
+[  1203.495 ms]     P4, B kilidini tutuyor
+[  1203.496 ms]     P4, A kilidini bekliyor
+[  1203.497 ms]     Bloke olan toplam iş parçacığı: 9 / 9
+[  1203.499 ms]     Kurban: P1 (beklemekten vazgeçecek)
+[  1219.027 ms] P1, A kilidini bıraktı
+[  1219.049 ms] P1 geri çekildi, tekrar deneyecek
+[  1219.064 ms] P4, A kilidini aldı
+[  1219.069 ms] P4, B tamponuna 416 ekledi (3/5)
+[  1219.070 ms] P4, A tamponuna 416 ekledi (3/5)
+[  1219.071 ms] P4, A kilidini bıraktı
+[  1219.095 ms] P4, B kilidini bıraktı
+[  1219.124 ms] C1, A kilidini aldı
+[  1219.172 ms] C5, A kilidini bekliyor
+[  1219.173 ms] P2, B kilidini aldı
+[  1220.265 ms] P2, A kilidini bekliyor
+[  1220.282 ms] C1, B kilidini bekliyor
+[  1220.319 ms] P1, A kilidini bekliyor
+[  1229.236 ms] P4 658 üretti
+[  1229.244 ms] P4, A tamponu dolu olduğu için bekliyor
+[  1403.662 ms] KAYNAK ÇEKİŞMESİ: A kilidini 3 iş parçacığı bekliyor (sahibi C1)
+[  1403.669 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi P2)
+[  1603.886 ms] KAYNAK ÇEKİŞMESİ: A kilidini 3 iş parçacığı bekliyor (sahibi C1)
+[  1603.894 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi P2)
+[  1603.895 ms] UZUN BEKLEME: C4 1000 ms'den uzun süredir B kilidini bekliyor
+[  1603.928 ms] *** KİLİTLENME #4 (mutex kaynaklı, 1220. ms'de oluştu) ***
+[  1603.929 ms]     Dairesel bekleme: C1 -> P2 -> C1
+[  1603.930 ms]     C1, A kilidini tutuyor
+[  1603.931 ms]     C1, B kilidini bekliyor
+[  1603.932 ms]     P2, B kilidini tutuyor
+[  1603.932 ms]     P2, A kilidini bekliyor
+[  1603.933 ms]     Bloke olan toplam iş parçacığı: 9 / 9
+[  1603.934 ms]     Kurban: C1 (beklemekten vazgeçecek)
+[  1621.446 ms] C1, A kilidini bıraktı
+[  1621.558 ms] C1 geri çekildi, tekrar deneyecek
+[  1621.585 ms] P2, A kilidini aldı
+[  1621.587 ms] P2, B tamponuna 967 ekledi (4/5)
+[  1621.588 ms] P2, A tamponuna 967 ekledi (4/5)
+[  1621.588 ms] P2, A kilidini bıraktı
+[  1621.598 ms] P2, B kilidini bıraktı
+[  1621.654 ms] C2, B kilidini aldı
+[  1621.667 ms] C5, A kilidini aldı
+[  1622.954 ms] C2, A kilidini bekliyor
+[  1622.997 ms] C5, B kilidini bekliyor
+[  1626.800 ms] C1, A kilidini bekliyor
+[  1631.818 ms] P2 735 üretti
+[  1631.824 ms] P2, A tamponu dolu olduğu için bekliyor
+[  1804.151 ms] KAYNAK ÇEKİŞMESİ: A kilidini 3 iş parçacığı bekliyor (sahibi C5)
+[  1804.157 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi C2)
+[  2004.462 ms] KAYNAK ÇEKİŞMESİ: A kilidini 3 iş parçacığı bekliyor (sahibi C5)
+[  2004.472 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi C2)
+[  2004.473 ms] UZUN BEKLEME: P3 1000 ms'den uzun süredir A tamponunda boş yer bekliyor
+[  2004.563 ms] *** KİLİTLENME #5 (mutex kaynaklı, 1623. ms'de oluştu) ***
+[  2004.565 ms]     Dairesel bekleme: C5 -> C2 -> C5
+[  2004.566 ms]     C5, A kilidini tutuyor
+[  2004.567 ms]     C5, B kilidini bekliyor
+[  2004.568 ms]     C2, B kilidini tutuyor
+[  2004.569 ms]     C2, A kilidini bekliyor
+[  2004.570 ms]     Bloke olan toplam iş parçacığı: 9 / 9
+[  2004.571 ms]     Kurban: C5 (beklemekten vazgeçecek)
+[  2024.578 ms] C5, A kilidini bıraktı
+[  2024.628 ms] C5 geri çekildi, tekrar deneyecek
+[  2024.736 ms] C2, A kilidini aldı
+[  2024.743 ms] C2, B tamponundan 579 aldı (3/5)
+[  2024.744 ms] C2, A tamponundan 579 aldı (3/5)
+[  2024.745 ms] C2, A kilidini bıraktı
+[  2024.746 ms] C2, B kilidini bıraktı
+[  2024.839 ms] C4, B kilidini aldı
+[  2024.845 ms] P4, B kilidini bekliyor
+[  2025.856 ms] P1, A kilidini aldı
+[  2026.007 ms] C4, A kilidini bekliyor
+[  2027.009 ms] P1, B kilidini bekliyor
+[  2028.887 ms] C5, A kilidini bekliyor
+[  2035.065 ms] C2 1158 tüketti
+[  2035.072 ms] C2, A tamponu boş olduğu için bekliyor
+[  2204.857 ms] KAYNAK ÇEKİŞMESİ: A kilidini 3 iş parçacığı bekliyor (sahibi P1)
+[  2204.871 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi C4)
+[  2405.052 ms] KAYNAK ÇEKİŞMESİ: A kilidini 3 iş parçacığı bekliyor (sahibi P1)
+[  2405.061 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi C4)
+[  2405.112 ms] *** KİLİTLENME #6 (mutex kaynaklı, 2027. ms'de oluştu) ***
+[  2405.113 ms]     Dairesel bekleme: P1 -> C4 -> P1
+[  2405.114 ms]     P1, A kilidini tutuyor
+[  2405.115 ms]     P1, B kilidini bekliyor
+[  2405.116 ms]     C4, B kilidini tutuyor
+[  2405.118 ms]     C4, A kilidini bekliyor
+[  2405.119 ms]     Bloke olan toplam iş parçacığı: 9 / 9
+[  2405.120 ms]     Kurban: P1 (beklemekten vazgeçecek)
+[  2428.667 ms] P1, A kilidini bıraktı
+[  2428.703 ms] P1 geri çekildi, tekrar deneyecek
+[  2428.817 ms] C4, A kilidini aldı
+[  2428.821 ms] C4, B tamponundan 325 aldı (2/5)
+[  2428.822 ms] C4, A tamponundan 325 aldı (2/5)
+[  2428.822 ms] C4, A kilidini bıraktı
+[  2428.859 ms] C4, B kilidini bıraktı
+[  2428.946 ms] P4, B kilidini aldı
+[  2428.950 ms] P3, A kilidini aldı
+[  2429.908 ms] P1, A kilidini bekliyor
+[  2430.301 ms] P3, B kilidini bekliyor
+[  2430.334 ms] P4, A kilidini bekliyor
+[  2439.148 ms] C4 650 tüketti
+[  2439.155 ms] C4, A tamponu boş olduğu için bekliyor
+[  2605.311 ms] KAYNAK ÇEKİŞMESİ: A kilidini 4 iş parçacığı bekliyor (sahibi P3)
+[  2805.533 ms] KAYNAK ÇEKİŞMESİ: A kilidini 4 iş parçacığı bekliyor (sahibi P3)
+[  2805.539 ms] UZUN BEKLEME: P2 1000 ms'den uzun süredir A tamponunda boş yer bekliyor
+[  2805.540 ms] UZUN BEKLEME: C1 1000 ms'den uzun süredir A kilidini bekliyor
+[  2805.592 ms] *** KİLİTLENME #7 (mutex kaynaklı, 2430. ms'de oluştu) ***
+[  2805.594 ms]     Dairesel bekleme: P3 -> P4 -> P3
+[  2805.594 ms]     P3, A kilidini tutuyor
+[  2805.595 ms]     P3, B kilidini bekliyor
+[  2805.596 ms]     P4, B kilidini tutuyor
+[  2805.597 ms]     P4, A kilidini bekliyor
+[  2805.598 ms]     Bloke olan toplam iş parçacığı: 9 / 9
+[  2805.598 ms]     Kurban: P4 (beklemekten vazgeçecek)
+[  2831.622 ms] P4, B kilidini bıraktı
+[  2831.656 ms] P4 geri çekildi, tekrar deneyecek
+[  2831.677 ms] P3, B kilidini aldı
+[  2831.679 ms] P3, A tamponuna 964 ekledi (3/5)
+[  2831.679 ms] P3, B tamponuna 964 ekledi (3/5)
+[  2831.680 ms] P3, B kilidini bıraktı
+[  2831.680 ms] P3, A kilidini bıraktı
+[  2831.718 ms] C5, A kilidini aldı
+[  2831.726 ms] C2, B kilidini aldı
+[  2832.838 ms] C5, B kilidini bekliyor
+[  2832.914 ms] C2, A kilidini bekliyor
+[  2835.792 ms] P4, B kilidini bekliyor
+[  2841.805 ms] P3 584 üretti
+[  2841.807 ms] P3, A tamponu dolu olduğu için bekliyor
+[  3005.833 ms] KAYNAK ÇEKİŞMESİ: A kilidini 3 iş parçacığı bekliyor (sahibi C5)
+[  3005.840 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi C2)
+[  3206.120 ms] KAYNAK ÇEKİŞMESİ: A kilidini 3 iş parçacığı bekliyor (sahibi C5)
+[  3206.273 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi C2)
+[  3206.290 ms] *** KİLİTLENME #8 (mutex kaynaklı, 2833. ms'de oluştu) ***
+[  3206.291 ms]     Dairesel bekleme: C5 -> C2 -> C5
+[  3206.292 ms]     C5, A kilidini tutuyor
+[  3206.293 ms]     C5, B kilidini bekliyor
+[  3206.294 ms]     C2, B kilidini tutuyor
+[  3206.295 ms]     C2, A kilidini bekliyor
+[  3206.296 ms]     Bloke olan toplam iş parçacığı: 9 / 9
+[  3206.297 ms]     Kurban: C2 (beklemekten vazgeçecek)
+[  3234.438 ms] C2, B kilidini bıraktı
+[  3234.464 ms] C2 geri çekildi, tekrar deneyecek
+[  3234.497 ms] C5, B kilidini aldı
+[  3234.500 ms] C5, A tamponundan 416 aldı (2/5)
+[  3234.500 ms] C5, B tamponundan 416 aldı (2/5)
+[  3234.501 ms] C5, B kilidini bıraktı
+[  3234.501 ms] C5, A kilidini bıraktı
+[  3234.533 ms] C1, A kilidini aldı
+[  3234.550 ms] P2, B kilidini aldı
+[  3235.611 ms] C1, B kilidini bekliyor
+[  3235.622 ms] P2, A kilidini bekliyor
+[  3235.653 ms] C2, B kilidini bekliyor
+[  3244.628 ms] C5 832 tüketti
+[  3244.642 ms] C5, A tamponu boş olduğu için bekliyor
+[  3406.653 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi C1)
+[  3406.663 ms] KAYNAK ÇEKİŞMESİ: B kilidini 3 iş parçacığı bekliyor (sahibi P2)
+[  3607.073 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi C1)
+[  3607.081 ms] KAYNAK ÇEKİŞMESİ: B kilidini 3 iş parçacığı bekliyor (sahibi P2)
+[  3607.082 ms] UZUN BEKLEME: P1 1000 ms'den uzun süredir A kilidini bekliyor
+[  3607.083 ms] UZUN BEKLEME: C4 1000 ms'den uzun süredir A tamponundan veri bekliyor
+[  3607.118 ms] *** KİLİTLENME #9 (mutex kaynaklı, 3236. ms'de oluştu) ***
+[  3607.119 ms]     Dairesel bekleme: C1 -> P2 -> C1
+[  3607.120 ms]     C1, A kilidini tutuyor
+[  3607.121 ms]     C1, B kilidini bekliyor
+[  3607.122 ms]     P2, B kilidini tutuyor
+[  3607.123 ms]     P2, A kilidini bekliyor
+[  3607.123 ms]     Bloke olan toplam iş parçacığı: 9 / 9
+[  3607.124 ms]     Kurban: P2 (beklemekten vazgeçecek)
+[  3636.713 ms] P2, B kilidini bıraktı
+[  3636.738 ms] P2 geri çekildi, tekrar deneyecek
+[  3636.832 ms] C1, B kilidini aldı
+[  3636.836 ms] C1, A tamponundan 967 aldı (1/5)
+[  3636.837 ms] C1, B tamponundan 967 aldı (1/5)
+[  3636.837 ms] C1, B kilidini bıraktı
+[  3636.851 ms] C1, A kilidini bıraktı
+[  3636.858 ms] C2, B kilidini aldı
+[  3636.875 ms] P1, A kilidini aldı
+[  3636.915 ms] P3, A kilidini bekliyor
+[  3637.933 ms] C2, A kilidini bekliyor
+[  3637.982 ms] P1, B kilidini bekliyor
+[  3638.824 ms] P2, B kilidini bekliyor
+[  3647.011 ms] C1 1934 tüketti
+[  3647.017 ms] C1, A tamponu boş olduğu için bekliyor
+[  3807.392 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P1)
+[  3807.402 ms] KAYNAK ÇEKİŞMESİ: B kilidini 3 iş parçacığı bekliyor (sahibi C2)
+[  4007.572 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P1)
+[  4007.578 ms] KAYNAK ÇEKİŞMESİ: B kilidini 3 iş parçacığı bekliyor (sahibi C2)
+[  4007.579 ms] UZUN BEKLEME: P4 1000 ms'den uzun süredir B kilidini bekliyor
+[  4007.609 ms] *** KİLİTLENME #10 (mutex kaynaklı, 3638. ms'de oluştu) ***
+[  4007.611 ms]     Dairesel bekleme: P1 -> C2 -> P1
+[  4007.612 ms]     P1, A kilidini tutuyor
+[  4007.613 ms]     P1, B kilidini bekliyor
+[  4007.614 ms]     C2, B kilidini tutuyor
+[  4007.614 ms]     C2, A kilidini bekliyor
+[  4007.615 ms]     Bloke olan toplam iş parçacığı: 9 / 9
+[  4007.616 ms]     Kurban: P1 (beklemekten vazgeçecek)
+[  4039.116 ms] P1, A kilidini bıraktı
+[  4039.149 ms] P1 geri çekildi, tekrar deneyecek
+[  4039.179 ms] C2, A kilidini aldı
+[  4039.184 ms] C2, B tamponundan 964 aldı (0/5)
+[  4039.185 ms] C2, A tamponundan 964 aldı (0/5)
+[  4039.186 ms] C2, A kilidini bıraktı
+[  4039.204 ms] C2, B kilidini bıraktı
+[  4039.219 ms] P3, A kilidini aldı
+[  4039.240 ms] P2, B kilidini aldı
+[  4040.232 ms] P1, A kilidini bekliyor
+[  4040.312 ms] P3, B kilidini bekliyor
+[  4040.315 ms] P2, A kilidini bekliyor
+[  4049.386 ms] C2 1928 tüketti
+[  4049.399 ms] C2, A tamponu boş olduğu için bekliyor
+[  4207.742 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P3)
+[  4207.748 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi P2)
+[  4408.147 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P3)
+[  4408.175 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi P2)
+[  4408.178 ms] UZUN BEKLEME: C5 1000 ms'den uzun süredir A tamponundan veri bekliyor
+[  4408.283 ms] *** KİLİTLENME #11 (mutex kaynaklı, 4040. ms'de oluştu) ***
+[  4408.285 ms]     Dairesel bekleme: P3 -> P2 -> P3
+[  4408.286 ms]     P3, A kilidini tutuyor
+[  4408.287 ms]     P3, B kilidini bekliyor
+[  4408.289 ms]     P2, B kilidini tutuyor
+[  4408.290 ms]     P2, A kilidini bekliyor
+[  4408.291 ms]     Bloke olan toplam iş parçacığı: 9 / 9
+[  4408.292 ms]     Kurban: P2 (beklemekten vazgeçecek)
+[  4441.917 ms] P2, B kilidini bıraktı
+[  4441.965 ms] P2 geri çekildi, tekrar deneyecek
+[  4442.036 ms] P3, B kilidini aldı
+[  4442.044 ms] P3, A tamponuna 584 ekledi (1/5)
+[  4442.046 ms] P3, B tamponuna 584 ekledi (1/5)
+[  4442.047 ms] P3, B kilidini bıraktı
+[  4442.048 ms] P3, A kilidini bıraktı
+[  4442.153 ms] C4, B kilidini aldı
+[  4442.210 ms] P1, A kilidini aldı
+[  4443.240 ms] C4, A kilidini bekliyor
+[  4443.300 ms] P1, B kilidini bekliyor
+[  4444.152 ms] P2, B kilidini bekliyor
+[  4452.345 ms] P3 6 üretti
+[  4452.351 ms] P3, A kilidini bekliyor
+[  4609.163 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P1)
+[  4609.185 ms] KAYNAK ÇEKİŞMESİ: B kilidini 3 iş parçacığı bekliyor (sahibi C4)
+[  4809.585 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P1)
+[  4809.629 ms] KAYNAK ÇEKİŞMESİ: B kilidini 3 iş parçacığı bekliyor (sahibi C4)
+[  4809.632 ms] UZUN BEKLEME: C1 1000 ms'den uzun süredir A tamponundan veri bekliyor
+[  4809.791 ms] *** KİLİTLENME #12 (mutex kaynaklı, 4443. ms'de oluştu) ***
+[  4809.795 ms]     Dairesel bekleme: P1 -> C4 -> P1
+[  4809.796 ms]     P1, A kilidini tutuyor
+[  4809.798 ms]     P1, B kilidini bekliyor
+[  4809.799 ms]     C4, B kilidini tutuyor
+[  4809.800 ms]     C4, A kilidini bekliyor
+[  4809.801 ms]     Bloke olan toplam iş parçacığı: 9 / 9
+[  4809.802 ms]     Kurban: P1 (beklemekten vazgeçecek)
+[  4845.161 ms] P1, A kilidini bıraktı
+[  4845.252 ms] P1 geri çekildi, tekrar deneyecek
+[  4845.315 ms] C4, A kilidini aldı
+[  4845.320 ms] C4, B tamponundan 584 aldı (0/5)
+[  4845.321 ms] C4, A tamponundan 584 aldı (0/5)
+[  4845.321 ms] C4, A kilidini bıraktı
+[  4845.322 ms] C4, B kilidini bıraktı
+[  4845.393 ms] P2, B kilidini aldı
+[  4846.392 ms] P1, A kilidini aldı
+[  4846.489 ms] P2, A kilidini bekliyor
+[  4847.476 ms] P1, B kilidini bekliyor
+[  4855.449 ms] C4 1168 tüketti
+[  4855.453 ms] C4, A tamponu boş olduğu için bekliyor
+[  5008.725 ms]   5. sn | kilit A: P1, dolu 0/5 | kilit B: P2, dolu 0/5 | kilitlenme: 12
+[  5009.911 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P1)
+[  5009.916 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi P2)
+[  5210.023 ms] KAYNAK ÇEKİŞMESİ: A kilidini 2 iş parçacığı bekliyor (sahibi P1)
+[  5210.029 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi P2)
+[  5210.031 ms] UZUN BEKLEME: C2 1000 ms'den uzun süredir A tamponundan veri bekliyor
+[  5210.070 ms] *** KİLİTLENME #13 (mutex kaynaklı, 4847. ms'de oluştu) ***
+[  5210.072 ms]     Dairesel bekleme: P1 -> P2 -> P1
+[  5210.072 ms]     P1, A kilidini tutuyor
+[  5210.073 ms]     P1, B kilidini bekliyor
+[  5210.074 ms]     P2, B kilidini tutuyor
+[  5210.075 ms]     P2, A kilidini bekliyor
+[  5210.076 ms]     Bloke olan toplam iş parçacığı: 9 / 9
+[  5210.076 ms]     Kurban: P1 (beklemekten vazgeçecek)
+[  5248.858 ms] P1, A kilidini bıraktı
+[  5248.931 ms] P1 geri çekildi, tekrar deneyecek
+[  5248.975 ms] P2, A kilidini aldı
+[  5249.098 ms] P2, B tamponuna 735 ekledi (1/5)
+[  5249.206 ms] P2, A tamponuna 735 ekledi (1/5)
+[  5249.207 ms] P2, A kilidini bıraktı
+[  5249.222 ms] P2, B kilidini bıraktı
+[  5249.246 ms] P3, A kilidini aldı
+[  5249.328 ms] C5, A kilidini bekliyor
+[  5249.338 ms] P4, B kilidini aldı
+[  5250.136 ms] P1, A kilidini bekliyor
+[  5250.409 ms] P4, A kilidini bekliyor
+[  5250.425 ms] P3, B kilidini bekliyor
+[  5259.387 ms] P2 158 üretti
+[  5259.399 ms] P2, B kilidini bekliyor
+[  5410.196 ms] KAYNAK ÇEKİŞMESİ: A kilidini 3 iş parçacığı bekliyor (sahibi P3)
+[  5410.203 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi P4)
+[  5610.352 ms] KAYNAK ÇEKİŞMESİ: A kilidini 3 iş parçacığı bekliyor (sahibi P3)
+[  5610.361 ms] KAYNAK ÇEKİŞMESİ: B kilidini 2 iş parçacığı bekliyor (sahibi P4)
+[  5610.406 ms] *** KİLİTLENME #14 (mutex kaynaklı, 5250. ms'de oluştu) ***
+[  5610.407 ms]     Dairesel bekleme: P3 -> P4 -> P3
+[  5610.408 ms]     P3, A kilidini tutuyor

@@ -1,0 +1,400 @@
+[     0.029 ms] Yapılandırma : config/deney4.conf
+[     0.043 ms] Süre         : 60 sn, 4 üretici, 10 tüketici, kurtarma açık
+[     0.044 ms] Tampon       : A[5]
+[     0.052 ms] Üretici      : P1   - -> A (50 ms)
+[     0.053 ms] Üretici      : P2   - -> A (50 ms)
+[     0.054 ms] Üretici      : P3   - -> A (50 ms)
+[     0.055 ms] Üretici      : P4   - -> A (50 ms)
+[     0.056 ms] Tüketici     : C1   A -> - (10 ms)
+[     0.057 ms] Tüketici     : C2   A -> - (10 ms)
+[     0.058 ms] Tüketici     : C3   A -> - (10 ms)
+[     0.059 ms] Tüketici     : C4   A -> - (10 ms)
+[     0.059 ms] Tüketici     : C5   A -> - (10 ms)
+[     0.060 ms] Tüketici     : C6   A -> - (10 ms)
+[     0.061 ms] Tüketici     : C7   A -> - (10 ms)
+[     0.062 ms] Tüketici     : C8   A -> - (10 ms)
+[     0.063 ms] Tüketici     : C9   A -> - (10 ms)
+[     0.064 ms] Tüketici     : C10  A -> - (10 ms)
+[     0.064 ms] 
+[     0.356 ms] Üretici P1 başladı (her 50 ms'de bir)
+[     0.435 ms] Üretici P2 başladı (her 50 ms'de bir)
+[     0.516 ms] Üretici P3 başladı (her 50 ms'de bir)
+[     0.621 ms] Üretici P4 başladı (her 50 ms'de bir)
+[     0.677 ms] Tüketici C1 başladı (her öğe 10 ms)
+[     0.684 ms] C1, A tamponu boş olduğu için bekliyor
+[     0.749 ms] Tüketici C2 başladı (her öğe 10 ms)
+[     0.750 ms] C2, A tamponu boş olduğu için bekliyor
+[     0.824 ms] Tüketici C3 başladı (her öğe 10 ms)
+[     0.840 ms] C3, A tamponu boş olduğu için bekliyor
+[     0.913 ms] Tüketici C4 başladı (her öğe 10 ms)
+[     0.914 ms] C4, A tamponu boş olduğu için bekliyor
+[     0.968 ms] Tüketici C5 başladı (her öğe 10 ms)
+[     0.970 ms] C5, A tamponu boş olduğu için bekliyor
+[     1.003 ms] Tüketici C6 başladı (her öğe 10 ms)
+[     1.004 ms] C6, A tamponu boş olduğu için bekliyor
+[     1.199 ms] Tüketici C8 başladı (her öğe 10 ms)
+[     1.201 ms] C8, A tamponu boş olduğu için bekliyor
+[     1.213 ms] Tüketici C10 başladı (her öğe 10 ms)
+[     1.215 ms] C10, A tamponu boş olduğu için bekliyor
+[     1.224 ms] Tüketici C7 başladı (her öğe 10 ms)
+[     1.227 ms] C7, A tamponu boş olduğu için bekliyor
+[     1.320 ms] Tüketici C9 başladı (her öğe 10 ms)
+[     1.322 ms] C9, A tamponu boş olduğu için bekliyor
+[    50.744 ms] P1 713 üretti
+[    50.744 ms] P2 967 üretti
+[    50.797 ms] P4 579 üretti
+[    50.807 ms] P1, A kilidini bekliyor
+[    50.808 ms] P2, A kilidini aldı
+[    50.831 ms] P2, A tamponuna 967 ekledi (1/5)
+[    50.832 ms] P2, A kilidini bıraktı
+[    50.841 ms] P1, A kilidini aldı
+[    50.842 ms] P1, A tamponuna 713 ekledi (2/5)
+[    50.842 ms] P1, A kilidini bıraktı
+[    50.846 ms] C1, A kilidini aldı
+[    50.850 ms] C1, A tamponundan 967 aldı (1/5)
+[    50.850 ms] P4, A kilidini bekliyor
+[    50.852 ms] C1, A kilidini bıraktı
+[    50.798 ms] P3 325 üretti
+[    50.872 ms] P3, A kilidini aldı
+[    50.874 ms] P3, A tamponuna 325 ekledi (2/5)
+[    50.875 ms] P3, A kilidini bıraktı
+[    50.883 ms] C2, A kilidini aldı
+[    50.884 ms] C2, A tamponundan 713 aldı (1/5)
+[    50.885 ms] C2, A kilidini bıraktı
+[    50.910 ms] P4, A kilidini aldı
+[    50.911 ms] P4, A tamponuna 579 ekledi (2/5)
+[    50.912 ms] P4, A kilidini bıraktı
+[    50.969 ms] C3, A kilidini aldı
+[    50.972 ms] C3, A tamponundan 325 aldı (1/5)
+[    50.972 ms] C3, A kilidini bıraktı
+[    51.043 ms] C4, A kilidini aldı
+[    51.046 ms] C4, A tamponundan 579 aldı (0/5)
+[    51.047 ms] C4, A kilidini bıraktı
+[    61.256 ms] C1 967 tüketti
+[    61.265 ms] C2 713 tüketti
+[    61.293 ms] C2, A tamponu boş olduğu için bekliyor
+[    61.293 ms] C1, A tamponu boş olduğu için bekliyor
+[    61.320 ms] C3 325 tüketti
+[    61.331 ms] C3, A tamponu boş olduğu için bekliyor
+[    61.376 ms] C4 579 tüketti
+[    61.381 ms] C4, A tamponu boş olduğu için bekliyor
+[   101.130 ms] P4 416 üretti
+[   101.130 ms] P1 907 üretti
+[   101.153 ms] P4, A kilidini aldı
+[   101.156 ms] P4, A tamponuna 416 ekledi (1/5)
+[   101.157 ms] P4, A kilidini bıraktı
+[   101.157 ms] P1, A kilidini bekliyor
+[   101.130 ms] P2 735 üretti
+[   101.423 ms] P2, A kilidini bekliyor
+[   101.217 ms] C5, A kilidini aldı
+[   101.453 ms] C5, A tamponundan 416 aldı (0/5)
+[   101.454 ms] C5, A kilidini bıraktı
+[   101.260 ms] P3 964 üretti
+[   101.464 ms] P3, A kilidini aldı
+[   101.465 ms] P3, A tamponuna 964 ekledi (1/5)
+[   101.466 ms] P3, A kilidini bıraktı
+[   101.485 ms] P1, A kilidini aldı
+[   101.488 ms] P1, A tamponuna 907 ekledi (2/5)
+[   101.489 ms] P1, A kilidini bıraktı
+[   101.549 ms] C9, A kilidini aldı
+[   101.551 ms] C9, A tamponundan 964 aldı (1/5)
+[   101.552 ms] C9, A kilidini bıraktı
+[   101.556 ms] C8, A kilidini aldı
+[   101.560 ms] C8, A tamponundan 907 aldı (0/5)
+[   101.560 ms] C8, A kilidini bıraktı
+[   101.575 ms] P2, A kilidini aldı
+[   101.577 ms] P2, A tamponuna 735 ekledi (1/5)
+[   101.577 ms] P2, A kilidini bıraktı
+[   101.598 ms] C7, A kilidini aldı
+[   101.600 ms] C7, A tamponundan 735 aldı (0/5)
+[   101.601 ms] C7, A kilidini bıraktı
+[   111.570 ms] C5 416 tüketti
+[   111.591 ms] C5, A tamponu boş olduğu için bekliyor
+[   111.718 ms] C7 735 tüketti
+[   111.722 ms] C7, A tamponu boş olduğu için bekliyor
+[   111.773 ms] C9 964 tüketti
+[   111.778 ms] C9, A tamponu boş olduğu için bekliyor
+[   111.803 ms] C8 907 tüketti
+[   111.807 ms] C8, A tamponu boş olduğu için bekliyor
+[   151.370 ms] P4 658 üretti
+[   151.382 ms] P4, A kilidini aldı
+[   151.383 ms] P4, A tamponuna 658 ekledi (1/5)
+[   151.383 ms] P4, A kilidini bıraktı
+[   151.420 ms] C6, A kilidini aldı
+[   151.425 ms] C6, A tamponundan 658 aldı (0/5)
+[   151.426 ms] C6, A kilidini bıraktı
+[   151.647 ms] P3 584 üretti
+[   151.655 ms] P3, A kilidini aldı
+[   151.656 ms] P3, A tamponuna 584 ekledi (1/5)
+[   151.656 ms] P3, A kilidini bıraktı
+[   151.725 ms] P2 158 üretti
+[   151.728 ms] P2, A kilidini aldı
+[   151.729 ms] P2, A tamponuna 158 ekledi (2/5)
+[   151.729 ms] P2, A kilidini bıraktı
+[   151.732 ms] P1 508 üretti
+[   151.736 ms] P1, A kilidini aldı
+[   151.738 ms] P1, A tamponuna 508 ekledi (3/5)
+[   151.738 ms] P1, A kilidini bıraktı
+[   151.763 ms] C10, A kilidini aldı
+[   151.768 ms] C10, A tamponundan 584 aldı (2/5)
+[   151.769 ms] C10, A kilidini bıraktı
+[   151.804 ms] C3, A kilidini aldı
+[   151.808 ms] C5, A kilidini bekliyor
+[   151.808 ms] C3, A tamponundan 158 aldı (1/5)
+[   151.812 ms] C3, A kilidini bıraktı
+[   151.824 ms] C5, A kilidini aldı
+[   151.825 ms] C5, A tamponundan 508 aldı (0/5)
+[   151.826 ms] C5, A kilidini bıraktı
+[   161.590 ms] C6 658 tüketti
+[   161.597 ms] C6, A tamponu boş olduğu için bekliyor
+[   161.862 ms] C10 584 tüketti
+[   161.864 ms] C10, A tamponu boş olduğu için bekliyor
+[   161.914 ms] C5 508 tüketti
+[   161.915 ms] C5, A tamponu boş olduğu için bekliyor
+[   161.934 ms] C3 158 tüketti
+[   161.934 ms] C3, A tamponu boş olduğu için bekliyor
+[   201.725 ms] P4 201 üretti
+[   201.746 ms] P4, A kilidini aldı
+[   201.747 ms] P4, A tamponuna 201 ekledi (1/5)
+[   201.748 ms] P4, A kilidini bıraktı
+[   201.927 ms] C6, A kilidini aldı
+[   201.947 ms] P1 191 üretti
+[   201.954 ms] C6, A tamponundan 201 aldı (0/5)
+[   201.955 ms] C6, A kilidini bıraktı
+[   201.958 ms] P1, A kilidini aldı
+[   201.959 ms] P1, A tamponuna 191 ekledi (1/5)
+[   201.959 ms] P1, A kilidini bıraktı
+[   202.010 ms] P2 387 üretti
+[   202.011 ms] P3 6 üretti
+[   202.015 ms] P2, A kilidini aldı
+[   202.018 ms] P2, A tamponuna 387 ekledi (2/5)
+[   202.017 ms] P3, A kilidini bekliyor
+[   202.019 ms] P2, A kilidini bıraktı
+[   202.023 ms] P3, A kilidini aldı
+[   202.024 ms] P3, A tamponuna 6 ekledi (3/5)
+[   202.024 ms] P3, A kilidini bıraktı
+[   202.031 ms] C1, A kilidini aldı
+[   202.034 ms] C1, A tamponundan 191 aldı (2/5)
+[   202.035 ms] C1, A kilidini bıraktı
+[   202.107 ms] C2, A kilidini aldı
+[   202.109 ms] C2, A tamponundan 387 aldı (1/5)
+[   202.110 ms] C2, A kilidini bıraktı
+[   202.123 ms] C7, A kilidini aldı
+[   202.125 ms] C7, A tamponundan 6 aldı (0/5)
+[   202.126 ms] C7, A kilidini bıraktı
+[   212.198 ms] C1 191 tüketti
+[   212.361 ms] C1, A tamponu boş olduğu için bekliyor
+[   212.199 ms] C2 387 tüketti
+[   212.401 ms] C2, A tamponu boş olduğu için bekliyor
+[   212.199 ms] C6 201 tüketti
+[   212.435 ms] C6, A tamponu boş olduğu için bekliyor
+[   212.256 ms] C7 6 tüketti
+[   212.452 ms] C7, A tamponu boş olduğu için bekliyor
+[   252.205 ms] P1 377 üretti
+[   252.238 ms] P1, A kilidini aldı
+[   252.240 ms] P1, A tamponuna 377 ekledi (1/5)
+[   252.205 ms] P4 743 üretti
+[   252.247 ms] P4, A kilidini bekliyor
+[   252.240 ms] P1, A kilidini bıraktı
+[   252.322 ms] P3 845 üretti
+[   252.324 ms] P3, A kilidini aldı
+[   252.324 ms] P3, A tamponuna 845 ekledi (2/5)
+[   252.325 ms] P3, A kilidini bıraktı
+[   252.401 ms] P4, A kilidini aldı
+[   252.404 ms] P4, A tamponuna 743 ekledi (3/5)
+[   252.404 ms] P4, A kilidini bıraktı
+[   252.427 ms] C5, A kilidini aldı
+[   252.431 ms] C5, A tamponundan 377 aldı (2/5)
+[   252.432 ms] C5, A kilidini bıraktı
+[   252.450 ms] P2 723 üretti
+[   252.451 ms] P2, A kilidini aldı
+[   252.452 ms] P2, A tamponuna 723 ekledi (3/5)
+[   252.453 ms] P2, A kilidini bıraktı
+[   252.464 ms] C10, A kilidini aldı
+[   252.467 ms] C10, A tamponundan 845 aldı (2/5)
+[   252.468 ms] C10, A kilidini bıraktı
+[   252.474 ms] C3, A kilidini aldı
+[   252.475 ms] C3, A tamponundan 743 aldı (1/5)
+[   252.476 ms] C3, A kilidini bıraktı
+[   252.552 ms] C4, A kilidini aldı
+[   252.558 ms] C4, A tamponundan 723 aldı (0/5)
+[   252.559 ms] C4, A kilidini bıraktı
+[   262.730 ms] C5 377 tüketti
+[   262.765 ms] C5, A tamponu boş olduğu için bekliyor
+[   262.776 ms] C4 723 tüketti
+[   262.796 ms] C10 845 tüketti
+[   262.803 ms] C10, A tamponu boş olduğu için bekliyor
+[   262.852 ms] C4, A tamponu boş olduğu için bekliyor
+[   262.743 ms] C3 743 tüketti
+[   262.862 ms] C3, A tamponu boş olduğu için bekliyor
+[   302.654 ms] P3 732 üretti
+[   302.654 ms] P1 599 üretti
+[   302.684 ms] P1, A kilidini bekliyor
+[   302.673 ms] P3, A kilidini aldı
+[   302.690 ms] P3, A tamponuna 732 ekledi (1/5)
+[   302.690 ms] P3, A kilidini bıraktı
+[   302.717 ms] P1, A kilidini aldı
+[   302.718 ms] P1, A tamponuna 599 ekledi (2/5)
+[   302.719 ms] P1, A kilidini bıraktı
+[   302.734 ms] P2 966 üretti
+[   302.737 ms] P2, A kilidini aldı
+[   302.738 ms] P2, A tamponuna 966 ekledi (3/5)
+[   302.739 ms] P2, A kilidini bıraktı
+[   302.773 ms] P4 75 üretti
+[   302.774 ms] P4, A kilidini aldı
+[   302.775 ms] P4, A tamponuna 75 ekledi (4/5)
+[   302.776 ms] P4, A kilidini bıraktı
+[   302.778 ms] C5, A kilidini bekliyor
+[   302.779 ms] C5, A kilidini aldı
+[   302.780 ms] C5, A tamponundan 732 aldı (3/5)
+[   302.781 ms] C5, A kilidini bıraktı
+[   302.802 ms] C8, A kilidini aldı
+[   302.805 ms] C8, A tamponundan 599 aldı (2/5)
+[   302.806 ms] C8, A kilidini bıraktı
+[   302.817 ms] C7, A kilidini aldı
+[   302.818 ms] C10, A kilidini bekliyor
+[   302.821 ms] C7, A tamponundan 966 aldı (1/5)
+[   302.822 ms] C7, A kilidini bıraktı
+[   302.827 ms] C10, A kilidini aldı
+[   302.828 ms] C10, A tamponundan 75 aldı (0/5)
+[   302.829 ms] C10, A kilidini bıraktı
+[   313.053 ms] C5 732 tüketti
+[   313.077 ms] C5, A tamponu boş olduğu için bekliyor
+[   313.053 ms] C10 75 tüketti
+[   313.122 ms] C10, A tamponu boş olduğu için bekliyor
+[   313.053 ms] C7 966 tüketti
+[   313.143 ms] C7, A tamponu boş olduğu için bekliyor
+[   313.187 ms] C8 599 tüketti
+[   313.192 ms] C8, A tamponu boş olduğu için bekliyor
+[   353.031 ms] P1 238 üretti
+[   353.080 ms] P3 883 üretti
+[   353.088 ms] P1, A kilidini aldı
+[   353.090 ms] P3, A kilidini bekliyor
+[   353.091 ms] P1, A tamponuna 238 ekledi (1/5)
+[   353.093 ms] P1, A kilidini bıraktı
+[   353.080 ms] P4 857 üretti
+[   353.136 ms] P4, A kilidini bekliyor
+[   353.031 ms] P2 236 üretti
+[   353.156 ms] C2, A kilidini bekliyor
+[   353.097 ms] P3, A kilidini aldı
+[   353.202 ms] P3, A tamponuna 883 ekledi (2/5)
+[   353.203 ms] P3, A kilidini bıraktı
+[   353.210 ms] P2, A kilidini aldı
+[   353.212 ms] P2, A tamponuna 236 ekledi (3/5)
+[   353.347 ms] P2, A kilidini bıraktı
+[   353.292 ms] C5, A kilidini bekliyor
+[   353.367 ms] C5, A kilidini aldı
+[   353.369 ms] C5, A tamponundan 238 aldı (2/5)
+[   353.370 ms] C5, A kilidini bıraktı
+[   353.383 ms] C2, A kilidini aldı
+[   353.385 ms] C2, A tamponundan 883 aldı (1/5)
+[   353.386 ms] C2, A kilidini bıraktı
+[   353.399 ms] C6, A kilidini aldı
+[   353.402 ms] C6, A tamponundan 236 aldı (0/5)
+[   353.402 ms] C6, A kilidini bıraktı
+[   353.429 ms] P4, A kilidini aldı
+[   353.430 ms] P4, A tamponuna 857 ekledi (1/5)
+[   353.431 ms] P4, A kilidini bıraktı
+[   353.477 ms] C10, A kilidini aldı
+[   353.479 ms] C10, A tamponundan 857 aldı (0/5)
+[   353.480 ms] C10, A kilidini bıraktı
+[   363.452 ms] C5 238 tüketti
+[   363.460 ms] C5, A tamponu boş olduğu için bekliyor
+[   363.485 ms] C2 883 tüketti
+[   363.488 ms] C6 236 tüketti
+[   363.488 ms] C2, A tamponu boş olduğu için bekliyor
+[   363.490 ms] C6, A tamponu boş olduğu için bekliyor
+[   363.560 ms] C10 857 tüketti
+[   363.561 ms] C10, A tamponu boş olduğu için bekliyor
+[   403.294 ms] P1 463 üretti
+[   403.306 ms] P1, A kilidini aldı
+[   403.307 ms] P1, A tamponuna 463 ekledi (1/5)
+[   403.308 ms] P1, A kilidini bıraktı
+[   403.375 ms] P3 456 üretti
+[   403.376 ms] P3, A kilidini aldı
+[   403.377 ms] P3, A tamponuna 456 ekledi (2/5)
+[   403.377 ms] P3, A kilidini bıraktı
+[   403.379 ms] C1, A kilidini bekliyor
+[   403.384 ms] C1, A kilidini aldı
+[   403.385 ms] C1, A tamponundan 463 aldı (1/5)
+[   403.386 ms] C1, A kilidini bıraktı
+[   403.416 ms] C7, A kilidini aldı
+[   403.418 ms] C7, A tamponundan 456 aldı (0/5)
+[   403.418 ms] C7, A kilidini bıraktı
+[   403.469 ms] P2 296 üretti
+[   403.470 ms] P2, A kilidini aldı
+[   403.471 ms] P2, A tamponuna 296 ekledi (1/5)
+[   403.472 ms] P2, A kilidini bıraktı
+[   403.495 ms] C8, A kilidini aldı
+[   403.496 ms] C8, A tamponundan 296 aldı (0/5)
+[   403.496 ms] C8, A kilidini bıraktı
+[   403.533 ms] P4 136 üretti
+[   403.534 ms] P4, A kilidini aldı
+[   403.534 ms] P4, A tamponuna 136 ekledi (1/5)
+[   403.535 ms] P4, A kilidini bıraktı
+[   403.556 ms] C9, A kilidini aldı
+[   403.557 ms] C9, A tamponundan 136 aldı (0/5)
+[   403.558 ms] C9, A kilidini bıraktı
+[   413.546 ms] C7 456 tüketti
+[   413.558 ms] C7, A tamponu boş olduğu için bekliyor
+[   413.572 ms] C1 463 tüketti
+[   413.576 ms] C1, A tamponu boş olduğu için bekliyor
+[   413.671 ms] C9 136 tüketti
+[   413.673 ms] C9, A tamponu boş olduğu için bekliyor
+[   413.689 ms] C8 296 tüketti
+[   413.693 ms] C8, A tamponu boş olduğu için bekliyor
+[   453.548 ms] P1 391 üretti
+[   453.560 ms] P1, A kilidini aldı
+[   453.562 ms] P1, A tamponuna 391 ekledi (1/5)
+[   453.563 ms] P1, A kilidini bıraktı
+[   453.612 ms] P3 556 üretti
+[   453.615 ms] P3, A kilidini aldı
+[   453.616 ms] P3, A tamponuna 556 ekledi (2/5)
+[   453.617 ms] P3, A kilidini bıraktı
+[   453.638 ms] P4 551 üretti
+[   453.639 ms] P4, A kilidini aldı
+[   453.640 ms] P4, A tamponuna 551 ekledi (3/5)
+[   453.641 ms] P4, A kilidini bıraktı
+[   453.676 ms] C7, A kilidini aldı
+[   453.678 ms] C7, A tamponundan 391 aldı (2/5)
+[   453.679 ms] C7, A kilidini bıraktı
+[   453.684 ms] C1, A kilidini aldı
+[   453.685 ms] C1, A tamponundan 556 aldı (1/5)
+[   453.685 ms] C1, A kilidini bıraktı
+[   453.707 ms] C3, A kilidini aldı
+[   453.707 ms] P2 386 üretti
+[   453.716 ms] P2, A kilidini bekliyor
+[   453.709 ms] C3, A tamponundan 551 aldı (0/5)
+[   453.718 ms] C3, A kilidini bıraktı
+[   453.724 ms] P2, A kilidini aldı
+[   453.725 ms] P2, A tamponuna 386 ekledi (1/5)
+[   453.725 ms] P2, A kilidini bıraktı
+[   453.755 ms] C6, A kilidini aldı
+[   453.756 ms] C6, A tamponundan 386 aldı (0/5)
+[   453.757 ms] C6, A kilidini bıraktı
+[   463.962 ms] C7 391 tüketti
+[   464.000 ms] C7, A tamponu boş olduğu için bekliyor
+[   464.064 ms] C1 556 tüketti
+[   464.066 ms] C1, A tamponu boş olduğu için bekliyor
+[   464.087 ms] C6 386 tüketti
+[   464.105 ms] C6, A tamponu boş olduğu için bekliyor
+[   464.106 ms] C3 551 tüketti
+[   464.392 ms] C3, A tamponu boş olduğu için bekliyor
+[   503.830 ms] P1 992 üretti
+[   503.881 ms] P1, A kilidini aldı
+[   503.883 ms] P1, A tamponuna 992 ekledi (1/5)
+[   503.883 ms] P1, A kilidini bıraktı
+[   503.917 ms] P4 415 üretti
+[   503.921 ms] P4, A kilidini aldı
+[   503.922 ms] P4, A tamponuna 415 ekledi (2/5)
+[   503.923 ms] P4, A kilidini bıraktı
+[   503.923 ms] P2 274 üretti
+[   503.927 ms] P2, A kilidini aldı
+[   503.929 ms] P2, A tamponuna 274 ekledi (3/5)
+[   503.929 ms] P2, A kilidini bıraktı
+[   503.942 ms] C2, A kilidini aldı
+[   503.949 ms] C2, A tamponundan 992 aldı (2/5)
+[   503.950 ms] C2, A kilidini bıraktı
+[   503.979 ms] P3 132 üretti
+[   503.984 ms] P3, A kilidini bekliyor
+[   503.981 ms] C7, A kilidini aldı

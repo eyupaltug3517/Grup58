@@ -1,0 +1,42 @@
+Yapılandırma : config/ornek.conf
+Süre         : 20 sn, 3 üretici, 3 tüketici, kurtarma açık
+Tampon       : A[22]
+Tampon       : B[12]
+Üretici      : P1   - -> A (2 ms)
+Üretici      : P2   - -> A (3 ms)
+Üretici      : P3   - -> B (2 ms)
+Tüketici     : C1   A -> - (2 ms)
+Tüketici     : C2   B -> - (3 ms)
+Tüketici     : C3   B -> A (2 ms)
+
+  5. sn | kilit A: boşta, dolu 22/22 | kilit B: boşta, dolu 3/12 | kilitlenme: 0
+ 10. sn | kilit A: boşta, dolu 22/22 | kilit B: boşta, dolu 3/12 | kilitlenme: 0
+ 15. sn | kilit A: boşta, dolu 22/22 | kilit B: boşta, dolu 1/12 | kilitlenme: 0
+ 20. sn | kilit A: boşta, dolu 22/22 | kilit B: boşta, dolu 1/12 | kilitlenme: 0
+
+================ SONUÇLAR ================
+--- İş parçacıkları (bekleme süreleri ms) ---
+Ad      Üretilen Tüketilen  Yer bekl. Veri bekl. Kilit bekl.  Bloke %
+P1          3771         0    12017.0        0.0         0.0     59.9
+P2          2284         0    12884.7        0.0         0.0     64.3
+P3          9390         0        0.0        0.0         0.1      0.0
+C1             0      9342        0.0        2.0         0.0      0.0
+C2             0      6079        0.0      995.2         0.2      5.0
+C3          3309      3310    12208.7      731.2         0.2     64.5
+--- Tamponlar ---
+A[22]: eklenen 9364, çıkarılan 9342, kalan 22, öğe başına tamponda bekleme 46.96 ms
+    kilit 18706 kere istendi, 0 kere çekişme oldu (%0.00)
+    sağlama: DOĞRU (kritik bölge ihlali: 0)
+B[12]: eklenen 9390, çıkarılan 9389, kalan 1, öğe başına tamponda bekleme 1.78 ms
+    kilit 18779 kere istendi, 32 kere çekişme oldu (%0.17)
+    sağlama: DOĞRU (kritik bölge ihlali: 0)
+--- Genel ---
+Çalışma süresi          : 20.05 sn
+Tampona eklenen öğe     : 18754 (935.5 öğe/sn)
+Tüketilen öğe (verim)   : 18731 (934.4 öğe/sn)
+İşlem başına bekleme    : 1.036 ms
+Bloke olma sayısı       : 8960 (ortalama 4.335 ms)
+Toplam bloke süre       : 38.8 sn (yer 37.1, veri 1.7, kilit 0.0)
+Zamanın bloke oranı     : %32.3
+CPU kullanımı           : %4.66 (tek çekirdek)
+Kilitlenme sayısı       : 0 (dakikada 0.0)

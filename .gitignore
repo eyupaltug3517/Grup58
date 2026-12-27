@@ -1,0 +1,5 @@
+*.o
+proje
+proje_kilitsiz
+proje.log
+cikti/*.log

@@ -1,0 +1,42 @@
+Yapılandırma : config/deney1.conf
+Süre         : 60 sn, 2 üretici, 2 tüketici, kurtarma açık
+Tampon       : A[6]
+Üretici      : P1   - -> A (10 ms)
+Üretici      : P2   - -> A (10 ms)
+Tüketici     : C1   A -> - (10 ms)
+Tüketici     : C2   A -> - (10 ms)
+
+  5. sn | kilit A: boşta, dolu 0/6 | kilitlenme: 0
+ 10. sn | kilit A: boşta, dolu 0/6 | kilitlenme: 0
+ 15. sn | kilit A: boşta, dolu 2/6 | kilitlenme: 0
+ 20. sn | kilit A: boşta, dolu 0/6 | kilitlenme: 0
+ 25. sn | kilit A: boşta, dolu 1/6 | kilitlenme: 0
+ 30. sn | kilit A: boşta, dolu 0/6 | kilitlenme: 0
+ 35. sn | kilit A: boşta, dolu 0/6 | kilitlenme: 0
+ 40. sn | kilit A: P1, dolu 0/6 | kilitlenme: 0
+ 45. sn | kilit A: boşta, dolu 0/6 | kilitlenme: 0
+ 50. sn | kilit A: boşta, dolu 1/6 | kilitlenme: 0
+ 55. sn | kilit A: boşta, dolu 0/6 | kilitlenme: 0
+ 60. sn | kilit A: boşta, dolu 1/6 | kilitlenme: 0
+
+================ SONUÇLAR ================
+--- İş parçacıkları (bekleme süreleri ms) ---
+Ad      Üretilen Tüketilen  Yer bekl. Veri bekl. Kilit bekl.  Bloke %
+P1          5803         0        0.0        0.0         2.2      0.0
+P2          5804         0        0.0        0.0         2.5      0.0
+C1             0      5803        0.0      176.8         1.1      0.3
+C2             0      5804        0.0      365.9         1.0      0.6
+--- Tamponlar ---
+A[6]: eklenen 11607, çıkarılan 11607, kalan 0, öğe başına tamponda bekleme 0.04 ms
+    kilit 23214 kere istendi, 207 kere çekişme oldu (%0.89)
+    sağlama: DOĞRU (kritik bölge ihlali: 0)
+--- Genel ---
+Çalışma süresi          : 60.01 sn
+Tampona eklenen öğe     : 11607 (193.4 öğe/sn)
+Tüketilen öğe (verim)   : 11607 (193.4 öğe/sn)
+İşlem başına bekleme    : 0.024 ms
+Bloke olma sayısı       : 6176 (ortalama 0.089 ms)
+Toplam bloke süre       : 0.5 sn (yer 0.0, veri 0.5, kilit 0.0)
+Zamanın bloke oranı     : %0.2
+CPU kullanımı           : %0.95 (tek çekirdek)
+Kilitlenme sayısı       : 0 (dakikada 0.0)

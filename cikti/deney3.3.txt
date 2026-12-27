@@ -1,0 +1,1251 @@
+Yapılandırma : config/deney3.conf
+Süre         : 60 sn, 4 üretici, 5 tüketici, kurtarma açık
+Tampon       : A[5]
+Tampon       : B[5]
+Üretici      : P1   - -> A+B (10 ms)
+Üretici      : P2   - -> B+A (10 ms)
+Üretici      : P3   - -> A+B (10 ms)
+Üretici      : P4   - -> B+A (10 ms)
+Tüketici     : C1   A+B -> - (10 ms)
+Tüketici     : C2   B+A -> - (10 ms)
+Tüketici     : C3   A+B -> - (10 ms)
+Tüketici     : C4   B+A -> - (10 ms)
+Tüketici     : C5   A+B -> - (10 ms)
+
+*** KİLİTLENME #1 (mutex kaynaklı, 12. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> P4 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P3 (beklemekten vazgeçecek)
+*** KİLİTLENME #2 (mutex kaynaklı, 417. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #3 (mutex kaynaklı, 821. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #4 (mutex kaynaklı, 1225. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> C2 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #5 (mutex kaynaklı, 1629. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C2 -> C1
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #6 (mutex kaynaklı, 2033. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> P2 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #7 (mutex kaynaklı, 2438. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> C2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #8 (mutex kaynaklı, 2841. ms'de oluştu) ***
+    Dairesel bekleme: C4 -> C1 -> C4
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #9 (mutex kaynaklı, 3245. ms'de oluştu) ***
+    Dairesel bekleme: C2 -> P3 -> C2
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #10 (mutex kaynaklı, 3650. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #11 (mutex kaynaklı, 4054. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> C2 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #12 (mutex kaynaklı, 4459. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> C2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+  5. sn | kilit A: P3, dolu 0/5 | kilit B: P2, dolu 0/5 | kilitlenme: 12
+*** KİLİTLENME #13 (mutex kaynaklı, 4811. ms'de oluştu) ***
+    Dairesel bekleme: P2 -> P3 -> P2
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #14 (mutex kaynaklı, 5215. ms'de oluştu) ***
+    Dairesel bekleme: C4 -> C1 -> C4
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #15 (mutex kaynaklı, 5619. ms'de oluştu) ***
+    Dairesel bekleme: C2 -> C5 -> C2
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #16 (mutex kaynaklı, 6023. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #17 (mutex kaynaklı, 6426. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> P4 -> C1
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #18 (mutex kaynaklı, 6830. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> C2 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C5 (beklemekten vazgeçecek)
+*** KİLİTLENME #19 (mutex kaynaklı, 7233. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> C4 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P3 (beklemekten vazgeçecek)
+*** KİLİTLENME #20 (mutex kaynaklı, 7637. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #21 (mutex kaynaklı, 8041. ms'de oluştu) ***
+    Dairesel bekleme: P4 -> P3 -> P4
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #22 (mutex kaynaklı, 8443. ms'de oluştu) ***
+    Dairesel bekleme: C2 -> C1 -> C2
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #23 (mutex kaynaklı, 8849. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> C2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #24 (mutex kaynaklı, 9252. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+ 10. sn | kilit A: P3, dolu 0/5 | kilit B: C2, dolu 0/5 | kilitlenme: 24
+*** KİLİTLENME #25 (mutex kaynaklı, 9656. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> C2 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P3 (beklemekten vazgeçecek)
+*** KİLİTLENME #26 (mutex kaynaklı, 10059. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> C4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #27 (mutex kaynaklı, 10464. ms'de oluştu) ***
+    Dairesel bekleme: P2 -> C1 -> P2
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #28 (mutex kaynaklı, 10869. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> P4 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #29 (mutex kaynaklı, 11223. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> C2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #30 (mutex kaynaklı, 11627. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C4 -> C1
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #31 (mutex kaynaklı, 12030. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> P2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #32 (mutex kaynaklı, 12435. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> C4 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #33 (mutex kaynaklı, 12838. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> C2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #34 (mutex kaynaklı, 13242. ms'de oluştu) ***
+    Dairesel bekleme: P4 -> C1 -> P4
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #35 (mutex kaynaklı, 13651. ms'de oluştu) ***
+    Dairesel bekleme: P2 -> C3 -> P2
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #36 (mutex kaynaklı, 14053. ms'de oluştu) ***
+    Dairesel bekleme: C2 -> P3 -> C2
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #37 (mutex kaynaklı, 14458. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> C4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+ 15. sn | kilit A: C3, dolu 0/5 | kilit B: C2, dolu 0/5 | kilitlenme: 37
+*** KİLİTLENME #38 (mutex kaynaklı, 14860. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> C2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #39 (mutex kaynaklı, 15264. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #40 (mutex kaynaklı, 15668. ms'de oluştu) ***
+    Dairesel bekleme: C4 -> C3 -> C4
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #41 (mutex kaynaklı, 16071. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #42 (mutex kaynaklı, 16474. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> P4 -> C1
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #43 (mutex kaynaklı, 16876. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> C2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #44 (mutex kaynaklı, 17228. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> P2 -> C1
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #45 (mutex kaynaklı, 17631. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> P4 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #46 (mutex kaynaklı, 18035. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #47 (mutex kaynaklı, 18437. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> C4 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P3 (beklemekten vazgeçecek)
+*** KİLİTLENME #48 (mutex kaynaklı, 18839. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> C2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #49 (mutex kaynaklı, 19243. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+ 20. sn | kilit A: C3, dolu 0/5 | kilit B: P2, dolu 0/5 | kilitlenme: 49
+*** KİLİTLENME #50 (mutex kaynaklı, 19646. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> P2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #51 (mutex kaynaklı, 20049. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> C4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #52 (mutex kaynaklı, 20452. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #53 (mutex kaynaklı, 20854. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> C2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #54 (mutex kaynaklı, 21257. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> P2 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P3 (beklemekten vazgeçecek)
+*** KİLİTLENME #55 (mutex kaynaklı, 21660. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> C2 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C5 (beklemekten vazgeçecek)
+*** KİLİTLENME #56 (mutex kaynaklı, 22063. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #57 (mutex kaynaklı, 22467. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C4 -> C1
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #58 (mutex kaynaklı, 22871. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> P2 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C5 (beklemekten vazgeçecek)
+*** KİLİTLENME #59 (mutex kaynaklı, 23274. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> P4 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #60 (mutex kaynaklı, 23677. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> C2 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #61 (mutex kaynaklı, 24080. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> P2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #62 (mutex kaynaklı, 24482. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> C2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+ 25. sn | kilit A: P3, dolu 0/5 | kilit B: P4, dolu 0/5 | kilitlenme: 62
+*** KİLİTLENME #63 (mutex kaynaklı, 24885. ms'de oluştu) ***
+    Dairesel bekleme: P4 -> P3 -> P4
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #64 (mutex kaynaklı, 25287. ms'de oluştu) ***
+    Dairesel bekleme: C4 -> C1 -> C4
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #65 (mutex kaynaklı, 25640. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #66 (mutex kaynaklı, 26042. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> C4 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C5 (beklemekten vazgeçecek)
+*** KİLİTLENME #67 (mutex kaynaklı, 26445. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #68 (mutex kaynaklı, 26848. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> C2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #69 (mutex kaynaklı, 27251. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> P4 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C5 (beklemekten vazgeçecek)
+*** KİLİTLENME #70 (mutex kaynaklı, 27654. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> P2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #71 (mutex kaynaklı, 28057. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> P4 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C5 (beklemekten vazgeçecek)
+*** KİLİTLENME #72 (mutex kaynaklı, 28462. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #73 (mutex kaynaklı, 28866. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> C4 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #74 (mutex kaynaklı, 29270. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> C2 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+ 30. sn | kilit A: C1, dolu 0/5 | kilit B: P4, dolu 0/5 | kilitlenme: 74
+*** KİLİTLENME #75 (mutex kaynaklı, 29673. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> P4 -> C1
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #76 (mutex kaynaklı, 30076. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> C2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #77 (mutex kaynaklı, 30480. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> C4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #78 (mutex kaynaklı, 30884. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> P2 -> C1
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #79 (mutex kaynaklı, 31289. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #80 (mutex kaynaklı, 31692. ms'de oluştu) ***
+    Dairesel bekleme: P2 -> C3 -> P2
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #81 (mutex kaynaklı, 32097. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> C2 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #82 (mutex kaynaklı, 32451. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> C4 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #83 (mutex kaynaklı, 32855. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C2 -> C1
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #84 (mutex kaynaklı, 33258. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> P2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #85 (mutex kaynaklı, 33662. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> C4 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C5 (beklemekten vazgeçecek)
+*** KİLİTLENME #86 (mutex kaynaklı, 34065. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> C2 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P3 (beklemekten vazgeçecek)
+*** KİLİTLENME #87 (mutex kaynaklı, 34468. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> P4 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C5 (beklemekten vazgeçecek)
+ 35. sn | kilit A: P3, dolu 0/5 | kilit B: P2, dolu 0/5 | kilitlenme: 87
+*** KİLİTLENME #88 (mutex kaynaklı, 34872. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> P2 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #89 (mutex kaynaklı, 35274. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> C4 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #90 (mutex kaynaklı, 35676. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #91 (mutex kaynaklı, 36079. ms'de oluştu) ***
+    Dairesel bekleme: C4 -> C3 -> C4
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #92 (mutex kaynaklı, 36481. ms'de oluştu) ***
+    Dairesel bekleme: P4 -> P3 -> P4
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #93 (mutex kaynaklı, 36885. ms'de oluştu) ***
+    Dairesel bekleme: C2 -> C1 -> C2
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #94 (mutex kaynaklı, 37288. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> P2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #95 (mutex kaynaklı, 37691. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> P4 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #96 (mutex kaynaklı, 38095. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> C4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #97 (mutex kaynaklı, 38499. ms'de oluştu) ***
+    Dairesel bekleme: P4 -> C3 -> P4
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #98 (mutex kaynaklı, 38902. ms'de oluştu) ***
+    Dairesel bekleme: C2 -> C1 -> C2
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #99 (mutex kaynaklı, 39255. ms'de oluştu) ***
+    Dairesel bekleme: P4 -> P3 -> P4
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P3 (beklemekten vazgeçecek)
+ 40. sn | kilit A: C5, dolu 0/5 | kilit B: C2, dolu 0/5 | kilitlenme: 99
+*** KİLİTLENME #100 (mutex kaynaklı, 39658. ms'de oluştu) ***
+    Dairesel bekleme: C2 -> C5 -> C2
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C5 (beklemekten vazgeçecek)
+*** KİLİTLENME #101 (mutex kaynaklı, 40061. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> C4 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #102 (mutex kaynaklı, 40466. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> P2 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #103 (mutex kaynaklı, 40869. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #104 (mutex kaynaklı, 41273. ms'de oluştu) ***
+    Dairesel bekleme: C4 -> C3 -> C4
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #105 (mutex kaynaklı, 41676. ms'de oluştu) ***
+    Dairesel bekleme: P2 -> C1 -> P2
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #106 (mutex kaynaklı, 42080. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> P4 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P3 (beklemekten vazgeçecek)
+*** KİLİTLENME #107 (mutex kaynaklı, 42483. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> P2 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #108 (mutex kaynaklı, 42887. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> P4 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P3 (beklemekten vazgeçecek)
+*** KİLİTLENME #109 (mutex kaynaklı, 43290. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> P2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #110 (mutex kaynaklı, 43694. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C4 -> C1
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #111 (mutex kaynaklı, 44098. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> P4 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P3 (beklemekten vazgeçecek)
+*** KİLİTLENME #112 (mutex kaynaklı, 44504. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> P2 -> C1
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+ 45. sn | kilit A: P3, dolu 0/5 | kilit B: P4, dolu 0/5 | kilitlenme: 112
+*** KİLİTLENME #113 (mutex kaynaklı, 44907. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> P4 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #114 (mutex kaynaklı, 45310. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #115 (mutex kaynaklı, 45664. ms'de oluştu) ***
+    Dairesel bekleme: P4 -> C3 -> P4
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #116 (mutex kaynaklı, 46067. ms'de oluştu) ***
+    Dairesel bekleme: P2 -> C5 -> P2
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #117 (mutex kaynaklı, 46470. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> C4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #118 (mutex kaynaklı, 46873. ms'de oluştu) ***
+    Dairesel bekleme: P4 -> P3 -> P4
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #119 (mutex kaynaklı, 47275. ms'de oluştu) ***
+    Dairesel bekleme: C4 -> C3 -> C4
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #120 (mutex kaynaklı, 47679. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #121 (mutex kaynaklı, 48082. ms'de oluştu) ***
+    Dairesel bekleme: P2 -> C1 -> P2
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #122 (mutex kaynaklı, 48487. ms'de oluştu) ***
+    Dairesel bekleme: P4 -> C5 -> P4
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C5 (beklemekten vazgeçecek)
+*** KİLİTLENME #123 (mutex kaynaklı, 48889. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C4 -> C1
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #124 (mutex kaynaklı, 49292. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> C2 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+ 50. sn | kilit A: C1, dolu 0/5 | kilit B: C4, dolu 0/5 | kilitlenme: 124
+*** KİLİTLENME #125 (mutex kaynaklı, 49695. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C4 -> C1
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #126 (mutex kaynaklı, 50099. ms'de oluştu) ***
+    Dairesel bekleme: C2 -> C5 -> C2
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #127 (mutex kaynaklı, 50503. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> C4 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #128 (mutex kaynaklı, 50907. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #129 (mutex kaynaklı, 51311. ms'de oluştu) ***
+    Dairesel bekleme: P2 -> C1 -> P2
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    C1, A kilidini tutuyor
+    C1, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+*** KİLİTLENME #130 (mutex kaynaklı, 51716. ms'de oluştu) ***
+    Dairesel bekleme: P4 -> P3 -> P4
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #131 (mutex kaynaklı, 52119. ms'de oluştu) ***
+    Dairesel bekleme: C4 -> C5 -> C4
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C5 (beklemekten vazgeçecek)
+*** KİLİTLENME #132 (mutex kaynaklı, 52523. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #133 (mutex kaynaklı, 52878. ms'de oluştu) ***
+    Dairesel bekleme: C2 -> C3 -> C2
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #134 (mutex kaynaklı, 53282. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #135 (mutex kaynaklı, 53686. ms'de oluştu) ***
+    Dairesel bekleme: C4 -> C3 -> C4
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #136 (mutex kaynaklı, 54089. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P1 (beklemekten vazgeçecek)
+*** KİLİTLENME #137 (mutex kaynaklı, 54493. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> P2 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P2 (beklemekten vazgeçecek)
+ 55. sn | kilit A: P1, dolu 0/5 | kilit B: C2, dolu 0/5 | kilitlenme: 137
+*** KİLİTLENME #138 (mutex kaynaklı, 54897. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> C2 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #139 (mutex kaynaklı, 55300. ms'de oluştu) ***
+    Dairesel bekleme: C4 -> C5 -> C4
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C5 (beklemekten vazgeçecek)
+*** KİLİTLENME #140 (mutex kaynaklı, 55703. ms'de oluştu) ***
+    Dairesel bekleme: C2 -> C3 -> C2
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #141 (mutex kaynaklı, 56107. ms'de oluştu) ***
+    Dairesel bekleme: P4 -> P3 -> P4
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P3 (beklemekten vazgeçecek)
+*** KİLİTLENME #142 (mutex kaynaklı, 56512. ms'de oluştu) ***
+    Dairesel bekleme: P2 -> C5 -> P2
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C5 (beklemekten vazgeçecek)
+*** KİLİTLENME #143 (mutex kaynaklı, 56915. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> C4 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C4 (beklemekten vazgeçecek)
+*** KİLİTLENME #144 (mutex kaynaklı, 57319. ms'de oluştu) ***
+    Dairesel bekleme: C5 -> C2 -> C5
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #145 (mutex kaynaklı, 57722. ms'de oluştu) ***
+    Dairesel bekleme: P1 -> P4 -> P1
+    P1, A kilidini tutuyor
+    P1, B kilidini bekliyor
+    P4, B kilidini tutuyor
+    P4, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P4 (beklemekten vazgeçecek)
+*** KİLİTLENME #146 (mutex kaynaklı, 58127. ms'de oluştu) ***
+    Dairesel bekleme: C4 -> C3 -> C4
+    C4, B kilidini tutuyor
+    C4, A kilidini bekliyor
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #147 (mutex kaynaklı, 58531. ms'de oluştu) ***
+    Dairesel bekleme: C2 -> C5 -> C2
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    C5, A kilidini tutuyor
+    C5, B kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C2 (beklemekten vazgeçecek)
+*** KİLİTLENME #148 (mutex kaynaklı, 58885. ms'de oluştu) ***
+    Dairesel bekleme: C3 -> C2 -> C3
+    C3, A kilidini tutuyor
+    C3, B kilidini bekliyor
+    C2, B kilidini tutuyor
+    C2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #149 (mutex kaynaklı, 59290. ms'de oluştu) ***
+    Dairesel bekleme: P3 -> P2 -> P3
+    P3, A kilidini tutuyor
+    P3, B kilidini bekliyor
+    P2, B kilidini tutuyor
+    P2, A kilidini bekliyor
+    Bloke olan toplam iş parçacığı: 9 / 9
+    Kurban: P3 (beklemekten vazgeçecek)
+ 60. sn | kilit A: C3, dolu 0/5 | kilit B: P4, dolu 0/5 | kilitlenme: 149
+
+================ SONUÇLAR ================
+--- İş parçacıkları (bekleme süreleri ms) ---
+Ad      Üretilen Tüketilen  Yer bekl. Veri bekl. Kilit bekl.  Bloke %
+P1            38         0    18987.3        0.0     40782.2     99.5
+P2            36         0    18591.2        0.0     41180.4     99.5
+P3            42         0    26126.4        0.0     33612.5     99.5
+P4            52         0    25773.5        0.0     33862.4     99.3
+C1             0        40        0.0    37480.1     22268.6     99.5
+C2             0        28        0.0    25996.4     33825.5     99.6
+C3             0        26        0.0    25116.4     34725.8     99.6
+C4             0        36        0.0    23833.8     35929.6     99.5
+C5             0        34        0.0    37015.5     22760.0     99.5
+--- Tamponlar ---
+A[5]: eklenen 84, çıkarılan 82, kalan 2, öğe başına tamponda bekleme 1824.32 ms
+    kilit 320 kere istendi, 267 kere çekişme oldu (%83.44)
+    sağlama: DOĞRU (kritik bölge ihlali: 0)
+B[5]: eklenen 84, çıkarılan 82, kalan 2, öğe başına tamponda bekleme 1824.32 ms
+    kilit 319 kere istendi, 260 kere çekişme oldu (%81.50)
+    sağlama: DOĞRU (kritik bölge ihlali: 0)
+--- Genel ---
+Çalışma süresi          : 60.06 sn
+Tampona eklenen öğe     : 168 (2.8 öğe/sn)
+Tüketilen öğe (verim)   : 164 (2.7 öğe/sn)
+İşlem başına bekleme    : 1620.083 ms
+Bloke olma sayısı       : 695 (ortalama 773.910 ms)
+Toplam bloke süre       : 537.9 sn (yer 89.5, veri 149.4, kilit 298.9)
+Zamanın bloke oranı     : %99.5
+CPU kullanımı           : %0.54 (tek çekirdek)
+Kilitlenme sayısı       : 149 (dakikada 148.9)
+    mutex kaynaklı 149, tampon kaynaklı 0
+    ilk kilitlenme 12.0. ms'de oluştu, ortalama tespit gecikmesi 373.6 ms
+    geri çekilme 149, atılan öğe 0

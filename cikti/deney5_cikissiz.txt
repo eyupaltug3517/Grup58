@@ -1,0 +1,937 @@
+Yapılandırma : config/deney5_cikissiz.conf
+Süre         : 60 sn, 2 üretici, 8 tüketici, kurtarma açık
+Tampon       : A[5]
+Tampon       : B[5]
+Üretici      : P1   - -> A (100 ms)
+Üretici      : P2   - -> A (100 ms)
+Tüketici     : C1   A -> B (10 ms)
+Tüketici     : C2   A -> B (10 ms)
+Tüketici     : C3   B -> A (10 ms)
+Tüketici     : C4   B -> A (10 ms)
+Tüketici     : C5   B -> A (10 ms)
+Tüketici     : C6   B -> A (10 ms)
+Tüketici     : C7   B -> A (10 ms)
+Tüketici     : C8   B -> A (10 ms)
+
+*** KİLİTLENME #1 (tampon kaynaklı, 1095. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #2 (tampon kaynaklı, 1476. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #3 (tampon kaynaklı, 1858. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #4 (tampon kaynaklı, 2239. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #5 (tampon kaynaklı, 2650. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #6 (tampon kaynaklı, 3113. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #7 (tampon kaynaklı, 3424. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #8 (tampon kaynaklı, 3846. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #9 (tampon kaynaklı, 4278. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+  5. sn | kilit A: boşta, dolu 5/5 | kilit B: boşta, dolu 5/5 | kilitlenme: 9
+*** KİLİTLENME #10 (tampon kaynaklı, 4690. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #11 (tampon kaynaklı, 5062. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #12 (tampon kaynaklı, 5434. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #13 (tampon kaynaklı, 5845. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #14 (tampon kaynaklı, 6277. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #15 (tampon kaynaklı, 6638. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #16 (tampon kaynaklı, 7060. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #17 (tampon kaynaklı, 7421. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #18 (tampon kaynaklı, 7873. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #19 (tampon kaynaklı, 8255. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #20 (tampon kaynaklı, 8667. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #21 (tampon kaynaklı, 9038. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #22 (tampon kaynaklı, 9470. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+ 10. sn | kilit A: boşta, dolu 5/5 | kilit B: boşta, dolu 5/5 | kilitlenme: 22
+*** KİLİTLENME #23 (tampon kaynaklı, 9842. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #24 (tampon kaynaklı, 10263. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #25 (tampon kaynaklı, 10624. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #26 (tampon kaynaklı, 11066. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #27 (tampon kaynaklı, 11489. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #28 (tampon kaynaklı, 11850. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #29 (tampon kaynaklı, 12282. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #30 (tampon kaynaklı, 12644. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #31 (tampon kaynaklı, 13066. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #32 (tampon kaynaklı, 13428. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #33 (tampon kaynaklı, 13840. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #34 (tampon kaynaklı, 14262. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+ 15. sn | kilit A: boşta, dolu 5/5 | kilit B: boşta, dolu 5/5 | kilitlenme: 34
+*** KİLİTLENME #35 (tampon kaynaklı, 14705. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #36 (tampon kaynaklı, 15066. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #37 (tampon kaynaklı, 15479. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #38 (tampon kaynaklı, 15840. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #39 (tampon kaynaklı, 16303. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #40 (tampon kaynaklı, 16695. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #41 (tampon kaynaklı, 17139. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #42 (tampon kaynaklı, 17661. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #43 (tampon kaynaklı, 18103. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #44 (tampon kaynaklı, 18475. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #45 (tampon kaynaklı, 18836. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #46 (tampon kaynaklı, 19247. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+ 20. sn | kilit A: boşta, dolu 5/5 | kilit B: boşta, dolu 5/5 | kilitlenme: 46
+*** KİLİTLENME #47 (tampon kaynaklı, 19720. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #48 (tampon kaynaklı, 20030. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #49 (tampon kaynaklı, 20453. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #50 (tampon kaynaklı, 20875. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #51 (tampon kaynaklı, 21267. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #52 (tampon kaynaklı, 21698. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #53 (tampon kaynaklı, 22059. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #54 (tampon kaynaklı, 22521. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #55 (tampon kaynaklı, 22883. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #56 (tampon kaynaklı, 23255. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #57 (tampon kaynaklı, 23677. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #58 (tampon kaynaklı, 24069. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #59 (tampon kaynaklı, 24481. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+ 25. sn | kilit A: boşta, dolu 5/5 | kilit B: boşta, dolu 5/5 | kilitlenme: 59
+*** KİLİTLENME #60 (tampon kaynaklı, 24895. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #61 (tampon kaynaklı, 25257. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #62 (tampon kaynaklı, 25689. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #63 (tampon kaynaklı, 26051. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #64 (tampon kaynaklı, 26473. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #65 (tampon kaynaklı, 26896. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #66 (tampon kaynaklı, 27288. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #67 (tampon kaynaklı, 27659. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #68 (tampon kaynaklı, 28070. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #69 (tampon kaynaklı, 28513. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #70 (tampon kaynaklı, 28894. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #71 (tampon kaynaklı, 29256. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C3 (beklemekten vazgeçecek)
+ 30. sn | kilit A: boşta, dolu 5/5 | kilit B: boşta, dolu 5/5 | kilitlenme: 71
+*** KİLİTLENME #72 (tampon kaynaklı, 29728. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #73 (tampon kaynaklı, 30089. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #74 (tampon kaynaklı, 30461. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #75 (tampon kaynaklı, 30872. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #76 (tampon kaynaklı, 31294. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #77 (tampon kaynaklı, 31687. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #78 (tampon kaynaklı, 32048. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #79 (tampon kaynaklı, 32480. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #80 (tampon kaynaklı, 32912. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #81 (tampon kaynaklı, 33284. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #82 (tampon kaynaklı, 33665. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #83 (tampon kaynaklı, 34097. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #84 (tampon kaynaklı, 34459. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+ 35. sn | kilit A: boşta, dolu 5/5 | kilit B: boşta, dolu 5/5 | kilitlenme: 84
+*** KİLİTLENME #85 (tampon kaynaklı, 34912. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #86 (tampon kaynaklı, 35295. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #87 (tampon kaynaklı, 35657. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #88 (tampon kaynaklı, 36090. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #89 (tampon kaynaklı, 36451. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #90 (tampon kaynaklı, 36893. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #91 (tampon kaynaklı, 37266. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #92 (tampon kaynaklı, 37688. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #93 (tampon kaynaklı, 38099. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #94 (tampon kaynaklı, 38471. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #95 (tampon kaynaklı, 38903. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #96 (tampon kaynaklı, 39275. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+ 40. sn | kilit A: boşta, dolu 5/5 | kilit B: boşta, dolu 5/5 | kilitlenme: 96
+*** KİLİTLENME #97 (tampon kaynaklı, 39686. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #98 (tampon kaynaklı, 40098. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #99 (tampon kaynaklı, 40460. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #100 (tampon kaynaklı, 40893. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #101 (tampon kaynaklı, 41275. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #102 (tampon kaynaklı, 41686. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #103 (tampon kaynaklı, 42128. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #104 (tampon kaynaklı, 42510. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #105 (tampon kaynaklı, 42892. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #106 (tampon kaynaklı, 43314. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #107 (tampon kaynaklı, 43729. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #108 (tampon kaynaklı, 44091. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #109 (tampon kaynaklı, 44534. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+ 45. sn | kilit A: boşta, dolu 5/5 | kilit B: boşta, dolu 5/5 | kilitlenme: 109
+*** KİLİTLENME #110 (tampon kaynaklı, 44917. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #111 (tampon kaynaklı, 45279. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #112 (tampon kaynaklı, 45701. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #113 (tampon kaynaklı, 46063. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #114 (tampon kaynaklı, 46475. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #115 (tampon kaynaklı, 46886. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #116 (tampon kaynaklı, 47309. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #117 (tampon kaynaklı, 47681. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #118 (tampon kaynaklı, 48092. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #119 (tampon kaynaklı, 48525. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #120 (tampon kaynaklı, 48886. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #121 (tampon kaynaklı, 49299. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+ 50. sn | kilit A: boşta, dolu 5/5 | kilit B: boşta, dolu 5/5 | kilitlenme: 121
+*** KİLİTLENME #122 (tampon kaynaklı, 49731. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #123 (tampon kaynaklı, 50103. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #124 (tampon kaynaklı, 50474. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #125 (tampon kaynaklı, 50927. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #126 (tampon kaynaklı, 51341. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #127 (tampon kaynaklı, 51703. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #128 (tampon kaynaklı, 52126. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #129 (tampon kaynaklı, 52499. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #130 (tampon kaynaklı, 52931. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #131 (tampon kaynaklı, 53303. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #132 (tampon kaynaklı, 53735. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #133 (tampon kaynaklı, 54117. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C3 (beklemekten vazgeçecek)
+*** KİLİTLENME #134 (tampon kaynaklı, 54478. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C3 (beklemekten vazgeçecek)
+ 55. sn | kilit A: boşta, dolu 5/5 | kilit B: boşta, dolu 5/5 | kilitlenme: 134
+*** KİLİTLENME #135 (tampon kaynaklı, 54901. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #136 (tampon kaynaklı, 55343. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #137 (tampon kaynaklı, 55705. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #138 (tampon kaynaklı, 56138. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #139 (tampon kaynaklı, 56500. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #140 (tampon kaynaklı, 56933. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #141 (tampon kaynaklı, 57314. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #142 (tampon kaynaklı, 57717. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #143 (tampon kaynaklı, 58099. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #144 (tampon kaynaklı, 58511. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #145 (tampon kaynaklı, 58933. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+*** KİLİTLENME #146 (tampon kaynaklı, 59294. ms'de oluştu) ***
+    Dairesel bekleme: C1 -> C3 -> C1
+    C1, B tamponunda boş yer bekliyor
+    C3, A tamponunda boş yer bekliyor
+    Bloke olan toplam iş parçacığı: 10 / 10
+    Kurban: C1 (beklemekten vazgeçecek)
+ 60. sn | kilit A: boşta, dolu 5/5 | kilit B: boşta, dolu 5/5 | kilitlenme: 146
+
+================ SONUÇLAR ================
+--- İş parçacıkları (bekleme süreleri ms) ---
+Ad      Üretilen Tüketilen  Yer bekl. Veri bekl. Kilit bekl.  Bloke %
+P1            83         0    51618.3        0.0         0.0     85.9
+P2            81         0    51799.6        0.0         0.0     86.3
+C1           319       460    55157.1      148.6         1.4     92.1
+C2           420       421    55566.5      148.1         0.2     92.8
+C3           108       115    58402.5      437.3         0.0     98.0
+C4           113       114    58440.8      448.0         0.3     98.1
+C5           123       124    58310.5      478.9         0.0     97.9
+C6           131       132    58207.2      469.2         0.1     97.7
+C7           124       125    58319.9      427.3         0.4     97.8
+C8           123       124    58247.2      509.9         0.0     97.8
+--- Tamponlar ---
+A[5]: eklenen 886, çıkarılan 881, kalan 5, öğe başına tamponda bekleme 336.67 ms
+    kilit 1767 kere istendi, 25 kere çekişme oldu (%1.41)
+    sağlama: DOĞRU (kritik bölge ihlali: 0)
+B[5]: eklenen 739, çıkarılan 734, kalan 5, öğe başına tamponda bekleme 396.96 ms
+    kilit 1473 kere istendi, 23 kere çekişme oldu (%1.56)
+    sağlama: DOĞRU (kritik bölge ihlali: 0)
+--- Genel ---
+Çalışma süresi          : 60.06 sn
+Tampona eklenen öğe     : 1625 (27.1 öğe/sn)
+Tüketilen öğe (verim)   : 1615 (26.9 öğe/sn)
+İşlem başına bekleme    : 175.043 ms
+Bloke olma sayısı       : 1123 (ortalama 505.022 ms)
+Toplam bloke süre       : 567.1 sn (yer 564.1, veri 3.1, kilit 0.0)
+Zamanın bloke oranı     : %94.4
+CPU kullanımı           : %1.07 (tek çekirdek)
+Kilitlenme sayısı       : 146 (dakikada 145.9)
+    mutex kaynaklı 0, tampon kaynaklı 146
+    ilk kilitlenme 1095.1. ms'de oluştu, ortalama tespit gecikmesi 350.1 ms
+    geri çekilme 0, atılan öğe 146

@@ -1,0 +1,74 @@
+Yapılandırma : config/deney2.conf
+Süre         : 60 sn, 10 üretici, 10 tüketici, kurtarma açık
+Tampon       : A[20]
+Üretici      : P1   - -> A (10 ms)
+Üretici      : P2   - -> A (10 ms)
+Üretici      : P3   - -> A (10 ms)
+Üretici      : P4   - -> A (10 ms)
+Üretici      : P5   - -> A (10 ms)
+Üretici      : P6   - -> A (10 ms)
+Üretici      : P7   - -> A (10 ms)
+Üretici      : P8   - -> A (10 ms)
+Üretici      : P9   - -> A (10 ms)
+Üretici      : P10  - -> A (10 ms)
+Tüketici     : C1   A -> - (10 ms)
+Tüketici     : C2   A -> - (10 ms)
+Tüketici     : C3   A -> - (10 ms)
+Tüketici     : C4   A -> - (10 ms)
+Tüketici     : C5   A -> - (10 ms)
+Tüketici     : C6   A -> - (10 ms)
+Tüketici     : C7   A -> - (10 ms)
+Tüketici     : C8   A -> - (10 ms)
+Tüketici     : C9   A -> - (10 ms)
+Tüketici     : C10  A -> - (10 ms)
+
+  5. sn | kilit A: boşta, dolu 1/20 | kilitlenme: 0
+ 10. sn | kilit A: boşta, dolu 2/20 | kilitlenme: 0
+ 15. sn | kilit A: boşta, dolu 1/20 | kilitlenme: 0
+ 20. sn | kilit A: boşta, dolu 3/20 | kilitlenme: 0
+ 25. sn | kilit A: boşta, dolu 1/20 | kilitlenme: 0
+ 30. sn | kilit A: C2, dolu 0/20 | kilitlenme: 0
+ 35. sn | kilit A: boşta, dolu 1/20 | kilitlenme: 0
+ 40. sn | kilit A: boşta, dolu 1/20 | kilitlenme: 0
+ 45. sn | kilit A: boşta, dolu 1/20 | kilitlenme: 0
+ 50. sn | kilit A: boşta, dolu 1/20 | kilitlenme: 0
+ 55. sn | kilit A: boşta, dolu 2/20 | kilitlenme: 0
+ 60. sn | kilit A: boşta, dolu 1/20 | kilitlenme: 0
+
+================ SONUÇLAR ================
+--- İş parçacıkları (bekleme süreleri ms) ---
+Ad      Üretilen Tüketilen  Yer bekl. Veri bekl. Kilit bekl.  Bloke %
+P1          5746         0        0.0        0.0       434.1      0.7
+P2          5748         0        0.0        0.0       432.0      0.7
+P3          5747         0        0.0        0.0       436.5      0.7
+P4          5748         0        0.0        0.0       424.7      0.7
+P5          5748         0        0.0        0.0       432.3      0.7
+P6          5748         0        0.0        0.0       415.0      0.7
+P7          5748         0        0.0        0.0       421.1      0.7
+P8          5745         0        0.0        0.0       432.2      0.7
+P9          5747         0        0.0        0.0       445.5      0.7
+P10         5746         0        0.0        0.0       434.7      0.7
+C1             0      5749        0.0      302.9       197.7      0.8
+C2             0      5744        0.0      350.9       217.9      0.9
+C3             0      5743        0.0      325.3       205.5      0.9
+C4             0      5745        0.0      336.5       210.4      0.9
+C5             0      5751        0.0      316.7       195.8      0.9
+C6             0      5747        0.0      316.2       208.3      0.9
+C7             0      5748        0.0      337.5       206.3      0.9
+C8             0      5747        0.0      318.6       207.6      0.9
+C9             0      5749        0.0      319.1       196.8      0.9
+C10            0      5747        0.0      338.5       199.0      0.9
+--- Tamponlar ---
+A[20]: eklenen 57471, çıkarılan 57470, kalan 1, öğe başına tamponda bekleme 1.49 ms
+    kilit 114941 kere istendi, 22760 kere çekişme oldu (%19.80)
+    sağlama: DOĞRU (kritik bölge ihlali: 0)
+--- Genel ---
+Çalışma süresi          : 60.02 sn
+Tampona eklenen öğe     : 57471 (957.6 öğe/sn)
+Tüketilen öğe (verim)   : 57470 (957.5 öğe/sn)
+İşlem başına bekleme    : 0.084 ms
+Bloke olma sayısı       : 32684 (ortalama 0.294 ms)
+Toplam bloke süre       : 9.6 sn (yer 0.0, veri 3.3, kilit 6.4)
+Zamanın bloke oranı     : %0.8
+CPU kullanımı           : %19.29 (tek çekirdek)
+Kilitlenme sayısı       : 0 (dakikada 0.0)
